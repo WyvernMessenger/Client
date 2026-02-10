@@ -30,7 +30,6 @@ if(ANDROID)
 else()
     add_executable(Client
         ${PROJECT_SOURCES}
-        LICENSE
     )
 endif()
 
